@@ -1,0 +1,95 @@
+{
+  "name": "Meera Nair",
+  "email": "meera.nair@example.com",
+  "phone": "+91-9988776655",
+  "location": "Pune, India",
+  "education": "B.E. in Information Technology, COEP Pune",
+  "cgpa": "8.4",
+  "graduation_year": "2024",
+  "links": {
+    "github": "https://github.com/meeranair",
+    "linkedin": "https://linkedin.com/in/meeranair",
+    "portfolio": "https://meeranair.dev"
+  },
+  "skills": [
+    {
+      "skill_name": "REST API Development",
+      "category_code": "SWE",
+      "evidence": "Built numerous REST APIs for web services and mobile backends.",
+      "confidence": "high",
+      "proficiency_level": 3,
+      "years_experience": 1.2,
+      "source": "resume"
+    },
+    {
+      "skill_name": "Java Backend",
+      "category_code": "COD",
+      "evidence": "Built scalable backend modules using Java for internal products.",
+      "confidence": "high",
+      "proficiency_level": 3,
+      "years_experience": 1.0,
+      "source": "resume"
+    },
+    {
+      "skill_name": "Hibernate",
+      "category_code": "SQL",
+      "evidence": "Used Hibernate ORM for database mapping and persistence in projects.",
+      "confidence": "medium",
+      "proficiency_level": 2,
+      "years_experience": 0.7,
+      "source": "resume"
+    },
+    {
+      "skill_name": "Postgres",
+      "category_code": "SQL",
+      "evidence": "Worked with PostgreSQL in deployment and analytics projects.",
+      "confidence": "high",
+      "proficiency_level": 2,
+      "years_experience": 0.8,
+      "source": "resume"
+    },
+    {
+      "skill_name": "Microservices",
+      "category_code": "SWE",
+      "evidence": "Designed modular service-based systems for distributed applications.",
+      "confidence": "medium",
+      "proficiency_level": 2,
+      "years_experience": 0.9,
+      "source": "resume"
+    }
+  ],
+  "soft_skills": ["communication", "leadership", "problem solving"],
+  "languages_spoken": ["English", "Marathi"],
+  "projects": [
+    {
+      "title": "Distributed Inventory Platform",
+      "description": "Created a microservice-based inventory and order processing system.",
+      "tech_used": ["Java", "REST APIs", "Hibernate", "PostgreSQL"]
+    }
+  ],
+  "hackathons": [
+    {
+      "name": "CodeSprint 2024",
+      "result": "winner",
+      "description": "Built an event-based analytics platform for campus clubs."
+    }
+  ],
+  "internships": [
+    {
+      "role": "Software Engineer Intern",
+      "org": "Persistent Systems",
+      "description": "Developed backend services and integrated PostgreSQL with Java services."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Java Associate",
+      "issuer": "Oracle",
+      "year": "2023"
+    }
+  ],
+  "achievements": ["Built a production-style microservice architecture", "Published an internal tool for the team"],
+  "preferred_roles": ["Backend Developer", "Software Engineer"],
+  "cv_file": "meera_resume.pdf",
+  "profile_completeness": 0.9
+}

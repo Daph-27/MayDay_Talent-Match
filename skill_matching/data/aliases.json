@@ -1,0 +1,6 @@
+{
+  "python": ["py", "python programming"],
+  "fastapi": ["fast api", "api framework"],
+  "sql": ["mysql", "postgresql", "database"],
+  "docker": ["containerization", "containers"]
+}

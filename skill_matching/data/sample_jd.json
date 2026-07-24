@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "source_type": "jd",
+  "source_file": "backend_platform_engineer.pdf",
+  "company": "FinTech Labs",
+  "role": "Backend Platform Engineer",
+  "location": "Hyderabad, India",
+  "experience_required": "1-3 years",
+  "employment_type": "Full-time",
+  "skills": [
+    {
+      "skill_name": "Spring Boot",
+      "normalized_name": "spring boot",
+      "category_code": "SWE",
+      "importance": "required",
+      "evidence": "Strong experience building backend systems with Spring Boot.",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Microservices",
+      "normalized_name": "microservices",
+      "category_code": "SWE",
+      "importance": "required",
+      "evidence": "Experience designing distributed services and APIs.",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "normalized_name": "postgresql",
+      "category_code": "SQL",
+      "importance": "preferred",
+      "evidence": "Experience with relational databases is beneficial.",
+      "confidence": "medium"
+    },
+    {
+      "skill_name": "REST APIs",
+      "normalized_name": "rest apis",
+      "category_code": "SWE",
+      "importance": "required",
+      "evidence": "Comfort building REST interfaces for internal products.",
+      "confidence": "high"
+    }
+  ],
+  "summary": {
+    "total_skills": 4,
+    "required_skills": 3,
+    "preferred_skills": 1
+  }
+}

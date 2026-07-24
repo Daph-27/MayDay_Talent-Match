@@ -1,0 +1,416 @@
+{
+  "profile_name": "Meera Nair",
+  "jd_role": "Backend Platform Engineer",
+  "summary": {
+    "matched_required_skills": 1,
+    "total_required_skills": 3,
+    "matched_optional_skills": 11,
+    "missing_skills": 3
+  },
+  "matches": [
+    {
+      "profile_skill": {
+        "skill_name": "Microservices",
+        "category_code": "SWE",
+        "evidence": "Designed modular service-based systems for distributed applications.",
+        "confidence": "medium",
+        "proficiency_level": 2,
+        "years_experience": 0.9,
+        "source": "resume",
+        "normalized_name": "microservices"
+      },
+      "jd_skill": {
+        "skill_name": "Microservices",
+        "normalized_name": "microservices",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Experience designing distributed services and APIs.",
+        "confidence": "high"
+      },
+      "match_type": "exact",
+      "score": 1.0,
+      "matched_skill": "microservices"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "REST API Development",
+        "category_code": "SWE",
+        "evidence": "Built numerous REST APIs for web services and mobile backends.",
+        "confidence": "high",
+        "proficiency_level": 3,
+        "years_experience": 1.2,
+        "source": "resume",
+        "normalized_name": "rest api development"
+      },
+      "jd_skill": {
+        "skill_name": "Spring Boot",
+        "normalized_name": "spring boot",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Strong experience building backend systems with Spring Boot.",
+        "confidence": "high"
+      },
+      "match_type": "embedding",
+      "score": 0.79,
+      "matched_skill": "spring boot"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "Java Backend",
+        "category_code": "COD",
+        "evidence": "Built scalable backend modules using Java for internal products.",
+        "confidence": "high",
+        "proficiency_level": 3,
+        "years_experience": 1.0,
+        "source": "resume",
+        "normalized_name": "java backend"
+      },
+      "jd_skill": {
+        "skill_name": "Spring Boot",
+        "normalized_name": "spring boot",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Strong experience building backend systems with Spring Boot.",
+        "confidence": "high"
+      },
+      "match_type": "embedding",
+      "score": 0.74,
+      "matched_skill": "spring boot"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "Hibernate",
+        "category_code": "SQL",
+        "evidence": "Used Hibernate ORM for database mapping and persistence in projects.",
+        "confidence": "medium",
+        "proficiency_level": 2,
+        "years_experience": 0.7,
+        "source": "resume",
+        "normalized_name": "hibernate"
+      },
+      "jd_skill": {
+        "skill_name": "Spring Boot",
+        "normalized_name": "spring boot",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Strong experience building backend systems with Spring Boot.",
+        "confidence": "high"
+      },
+      "match_type": "embedding",
+      "score": 0.72,
+      "matched_skill": "spring boot"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "Postgres",
+        "category_code": "SQL",
+        "evidence": "Worked with PostgreSQL in deployment and analytics projects.",
+        "confidence": "high",
+        "proficiency_level": 2,
+        "years_experience": 0.8,
+        "source": "resume",
+        "normalized_name": "postgres"
+      },
+      "jd_skill": {
+        "skill_name": "PostgreSQL",
+        "normalized_name": "postgresql",
+        "category_code": "SQL",
+        "importance": "preferred",
+        "evidence": "Experience with relational databases is beneficial.",
+        "confidence": "medium"
+      },
+      "match_type": "embedding",
+      "score": 0.68,
+      "matched_skill": "postgresql"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "REST API Development",
+        "category_code": "SWE",
+        "evidence": "Built numerous REST APIs for web services and mobile backends.",
+        "confidence": "high",
+        "proficiency_level": 3,
+        "years_experience": 1.2,
+        "source": "resume",
+        "normalized_name": "rest api development"
+      },
+      "jd_skill": {
+        "skill_name": "Spring Boot",
+        "normalized_name": "spring boot",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Strong experience building backend systems with Spring Boot.",
+        "confidence": "high"
+      },
+      "match_type": "semantic_category",
+      "score": 0.65,
+      "matched_skill": "spring boot"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "REST API Development",
+        "category_code": "SWE",
+        "evidence": "Built numerous REST APIs for web services and mobile backends.",
+        "confidence": "high",
+        "proficiency_level": 3,
+        "years_experience": 1.2,
+        "source": "resume",
+        "normalized_name": "rest api development"
+      },
+      "jd_skill": {
+        "skill_name": "Microservices",
+        "normalized_name": "microservices",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Experience designing distributed services and APIs.",
+        "confidence": "high"
+      },
+      "match_type": "semantic_category",
+      "score": 0.65,
+      "matched_skill": "microservices"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "REST API Development",
+        "category_code": "SWE",
+        "evidence": "Built numerous REST APIs for web services and mobile backends.",
+        "confidence": "high",
+        "proficiency_level": 3,
+        "years_experience": 1.2,
+        "source": "resume",
+        "normalized_name": "rest api development"
+      },
+      "jd_skill": {
+        "skill_name": "REST APIs",
+        "normalized_name": "rest apis",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Comfort building REST interfaces for internal products.",
+        "confidence": "high"
+      },
+      "match_type": "semantic_category",
+      "score": 0.65,
+      "matched_skill": "rest apis"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "Hibernate",
+        "category_code": "SQL",
+        "evidence": "Used Hibernate ORM for database mapping and persistence in projects.",
+        "confidence": "medium",
+        "proficiency_level": 2,
+        "years_experience": 0.7,
+        "source": "resume",
+        "normalized_name": "hibernate"
+      },
+      "jd_skill": {
+        "skill_name": "PostgreSQL",
+        "normalized_name": "postgresql",
+        "category_code": "SQL",
+        "importance": "preferred",
+        "evidence": "Experience with relational databases is beneficial.",
+        "confidence": "medium"
+      },
+      "match_type": "semantic_category",
+      "score": 0.65,
+      "matched_skill": "postgresql"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "Postgres",
+        "category_code": "SQL",
+        "evidence": "Worked with PostgreSQL in deployment and analytics projects.",
+        "confidence": "high",
+        "proficiency_level": 2,
+        "years_experience": 0.8,
+        "source": "resume",
+        "normalized_name": "postgres"
+      },
+      "jd_skill": {
+        "skill_name": "PostgreSQL",
+        "normalized_name": "postgresql",
+        "category_code": "SQL",
+        "importance": "preferred",
+        "evidence": "Experience with relational databases is beneficial.",
+        "confidence": "medium"
+      },
+      "match_type": "semantic_category",
+      "score": 0.65,
+      "matched_skill": "postgresql"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "Microservices",
+        "category_code": "SWE",
+        "evidence": "Designed modular service-based systems for distributed applications.",
+        "confidence": "medium",
+        "proficiency_level": 2,
+        "years_experience": 0.9,
+        "source": "resume",
+        "normalized_name": "microservices"
+      },
+      "jd_skill": {
+        "skill_name": "Spring Boot",
+        "normalized_name": "spring boot",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Strong experience building backend systems with Spring Boot.",
+        "confidence": "high"
+      },
+      "match_type": "semantic_category",
+      "score": 0.65,
+      "matched_skill": "spring boot"
+    },
+    {
+      "profile_skill": {
+        "skill_name": "Microservices",
+        "category_code": "SWE",
+        "evidence": "Designed modular service-based systems for distributed applications.",
+        "confidence": "medium",
+        "proficiency_level": 2,
+        "years_experience": 0.9,
+        "source": "resume",
+        "normalized_name": "microservices"
+      },
+      "jd_skill": {
+        "skill_name": "REST APIs",
+        "normalized_name": "rest apis",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Comfort building REST interfaces for internal products.",
+        "confidence": "high"
+      },
+      "match_type": "semantic_category",
+      "score": 0.65,
+      "matched_skill": "rest apis"
+    }
+  ],
+  "scoring": {
+    "score": 1.387,
+    "exact_matches": 1,
+    "alias_matches": 0,
+    "semantic_matches": 7,
+    "total_jd_skills": 4,
+    "weighted_matches": 5.55
+  },
+  "recommendations": [
+    {
+      "skill": {
+        "skill_name": "Spring Boot",
+        "normalized_name": "spring boot",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Strong experience building backend systems with Spring Boot.",
+        "confidence": "high"
+      },
+      "reason": "Skill missing from profile",
+      "explanation": "Skill missing from profile This is recommended because the candidate profile does not yet demonstrate the same capability strongly enough for the target role."
+    },
+    {
+      "skill": {
+        "skill_name": "PostgreSQL",
+        "normalized_name": "postgresql",
+        "category_code": "SQL",
+        "importance": "preferred",
+        "evidence": "Experience with relational databases is beneficial.",
+        "confidence": "medium"
+      },
+      "reason": "Skill missing from profile",
+      "explanation": "Skill missing from profile This is recommended because the candidate profile does not yet demonstrate the same capability strongly enough for the target role."
+    },
+    {
+      "skill": {
+        "skill_name": "REST APIs",
+        "normalized_name": "rest apis",
+        "category_code": "SWE",
+        "importance": "required",
+        "evidence": "Comfort building REST interfaces for internal products.",
+        "confidence": "high"
+      },
+      "reason": "Skill missing from profile",
+      "explanation": "Skill missing from profile This is recommended because the candidate profile does not yet demonstrate the same capability strongly enough for the target role."
+    }
+  ],
+  "reasoning": [
+    {
+      "source": "fallback",
+      "skill": "Spring Boot",
+      "reason": "REST API Development is a strong semantic proxy for Spring Boot because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.65
+    },
+    {
+      "source": "fallback",
+      "skill": "Microservices",
+      "reason": "REST API Development is a strong semantic proxy for Microservices because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.65
+    },
+    {
+      "source": "fallback",
+      "skill": "REST APIs",
+      "reason": "REST API Development is a strong semantic proxy for REST APIs because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.65
+    },
+    {
+      "source": "fallback",
+      "skill": "PostgreSQL",
+      "reason": "Hibernate is a strong semantic proxy for PostgreSQL because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.65
+    },
+    {
+      "source": "fallback",
+      "skill": "PostgreSQL",
+      "reason": "Postgres is a strong semantic proxy for PostgreSQL because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.65
+    },
+    {
+      "source": "fallback",
+      "skill": "Spring Boot",
+      "reason": "Microservices is a strong semantic proxy for Spring Boot because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.65
+    },
+    {
+      "source": "fallback",
+      "skill": "REST APIs",
+      "reason": "Microservices is a strong semantic proxy for REST APIs because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.65
+    },
+    {
+      "source": "fallback",
+      "skill": "Spring Boot",
+      "reason": "REST API Development is a strong semantic proxy for Spring Boot because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.79
+    },
+    {
+      "source": "fallback",
+      "skill": "Spring Boot",
+      "reason": "Java Backend is a strong semantic proxy for Spring Boot because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.74
+    },
+    {
+      "source": "fallback",
+      "skill": "Spring Boot",
+      "reason": "Hibernate is a strong semantic proxy for Spring Boot because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.72
+    },
+    {
+      "source": "fallback",
+      "skill": "PostgreSQL",
+      "reason": "Postgres is a strong semantic proxy for PostgreSQL because the underlying capability is related even if the exact terms differ.",
+      "confidence": 0.68
+    }
+  ],
+  "matched_skills": [
+    "Microservices",
+    "Spring Boot",
+    "Spring Boot",
+    "Spring Boot",
+    "PostgreSQL",
+    "Spring Boot",
+    "Microservices",
+    "REST APIs",
+    "PostgreSQL",
+    "PostgreSQL",
+    "Spring Boot",
+    "REST APIs"
+  ]
+}
