@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "source_type": "jd",
+  "source_file": "sample2.docx",
+  "company": "Microsoft",
+  "role": "Software Engineer I",
+  "location": "Hyderabad, India",
+  "experience_required": "0-2 years",
+  "employment_type": null,
+  "skills": [
+    {
+      "skill_name": "Java",
+      "normalized_name": "java",
+      "category_code": "COD",
+      "importance": "required",
+      "evidence": "build scalable backend services using Java",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Python",
+      "normalized_name": "python",
+      "category_code": "COD",
+      "importance": "required",
+      "evidence": "and Python",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "normalized_name": "postgresql",
+      "category_code": "SQL",
+      "importance": "required",
+      "evidence": "relational databases such as PostgreSQL",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Data Structures & Algorithms",
+      "normalized_name": "data structures & algorithms",
+      "category_code": "DSA",
+      "importance": "required",
+      "evidence": "data structures and algorithms",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Azure",
+      "normalized_name": "azure",
+      "category_code": "CLOUD",
+      "importance": "preferred",
+      "evidence": "cloud platforms like Azure is a plus",
+      "confidence": "medium"
+    },
+    {
+      "skill_name": "Communication",
+      "normalized_name": "communication",
+      "category_code": "COMM",
+      "importance": "required",
+      "evidence": "written and verbal communication skills",
+      "confidence": "high"
+    }
+  ],
+  "summary": {
+    "total_skills": 6,
+    "required_skills": 5,
+    "preferred_skills": 1
+  }
+}
