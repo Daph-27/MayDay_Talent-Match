@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "source_type": "jd",
+  "source_file": "sample2.docx",
+  "company": "Microsoft",
+  "role": "Software Engineer I",
+  "location": "Hyderabad, India",
+  "experience_required": "0-2 years",
+  "employment_type": null,
+  "skills": [
+    {
+      "skill_name": "Java",
+      "normalized_name": "java",
+      "category_code": "COD",
+      "importance": "required",
+      "evidence": "Design and build scalable backend services using Java and Python.",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Python",
+      "normalized_name": "python",
+      "category_code": "COD",
+      "importance": "required",
+      "evidence": "Design and build scalable backend services using Java and Python.",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Data Structures and Algorithms",
+      "normalized_name": "data structures and algorithms",
+      "category_code": "DSA",
+      "importance": "required",
+      "evidence": "Strong understanding of data structures and algorithms.",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "normalized_name": "postgresql",
+      "category_code": "SQL",
+      "importance": "required",
+      "evidence": "Work with relational databases such as PostgreSQL to model data.",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Cloud Platforms (Azure)",
+      "normalized_name": "azure",
+      "category_code": "CLOUD",
+      "importance": "preferred",
+      "evidence": "Experience with cloud platforms like Azure is a plus.",
+      "confidence": "medium"
+    },
+    {
+      "skill_name": "Written and Verbal Communication",
+      "normalized_name": "communication skills",
+      "category_code": "COMM",
+      "importance": "required",
+      "evidence": "Excellent written and verbal communication skills.",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Code Reviews",
+      "normalized_name": "code reviews",
+      "category_code": "SWE",
+      "importance": "required",
+      "evidence": "Write clean, well-tested code and participate in code reviews.",
+      "confidence": "high"
+    },
+    {
+      "skill_name": "Scalable Backend Services",
+      "normalized_name": "scalable backend services",
+      "category_code": "SYSD",
+      "importance": "required",
+      "evidence": "Design and build scalable backend services using Java and Python.",
+      "confidence": "high"
+    }
+  ],
+  "summary": {
+    "total_skills": 8,
+    "required_skills": 7,
+    "preferred_skills": 1
+  },
+  "education": null,
+  "projects": null,
+  "experience": null
+}
